@@ -1,0 +1,15 @@
+{
+  "slug": "caffe-mondo",
+  "business_name": "Caffe Mondo",
+  "category": "coffee-roastery",
+  "layout": "full-bleed-cinema",
+  "aesthetic": "nocturne-brass",
+  "palette_family": "nocturne-brass",
+  "display_font": "Cormorant Garamond",
+  "body_font": "DM Sans",
+  "hero_type": "full-bleed-photo",
+  "signature_interactions": [
+    "interactive-order-bag-drawer",
+    "smooth-scroll-reveals-and-branch-map-switcher"
+  ]
+}

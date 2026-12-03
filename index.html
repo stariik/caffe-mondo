@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caffe Mondo — Perfection Created with Coffee Beans | Tbilisi Roastery</title>
+  <meta name="description" content="Caffe Mondo — Italian roasting tradition crafted in Tbilisi since 1998. 100% Arabica whole beans, drip coffee, Nespresso-compatible capsules, espresso machines, and HORECA supply across Georgia and the USA.">
+  <meta name="theme-color" content="#0E0D0C">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&family=Noto+Sans+Georgian:wght@400;500;600&family=Noto+Serif+Georgian:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Caffe Mondo home">
+        <img src="assets/mondo-logo.png" alt="Caffe Mondo monogram" class="brand-logo" width="80" height="101">
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#story" data-i18n="nav_story">Heritage</a>
+        <a href="#collection" data-i18n="nav_collection">Coffee &amp; Shop</a>
+        <a href="#horeca" data-i18n="nav_horeca">HORECA</a>
+        <a href="#locations" data-i18n="nav_locations">Locations</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-set-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-set-lang="ka" aria-pressed="false">ქარ</button>
+        </div>
+
+        <button type="button" class="bag-trigger" id="openBagBtn" aria-label="Open order bag">
+          <span class="bag-label" data-i18n="nav_bag">Bag</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile slide-down nav -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#story" data-i18n="nav_story">Heritage</a>
+      <a href="#collection" data-i18n="nav_collection">Coffee &amp; Shop</a>
+      <a href="#horeca" data-i18n="nav_horeca">HORECA</a>
+      <a href="#locations" data-i18n="nav_locations">Locations</a>
+      <a href="tel:+995322984024" class="mobile-nav-phone">(+995 32) 298 40 24</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- SECTION 1: FULL-BLEED CINEMA HERO -->
+    <section class="hero" id="top">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-espresso.jpg" alt="Freshly pulled golden-crema espresso from a brushed brass Italian portafilter on dark obsidian stone" class="hero-img" id="heroImg" fetchpriority="high" width="1408" height="768">
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-content container">
+        <p class="eyebrow hero-enter" data-i18n="hero_eyebrow">Tbilisi Roastery · Est. 1998 · Georgia &amp; USA</p>
+        <h1 class="hero-title hero-enter" data-i18n="hero_title">Perfection created with coffee beans.</h1>
+        <p class="hero-sub hero-enter" data-i18n="hero_sub">
+          Italian roasting mastery, European coffee laboratories, and automated Tbilisi precision — poured in our city cafés, stocked across Georgia, and exported worldwide.
+        </p>
+
+        <div class="hero-cta hero-enter">
+          <a href="#collection" class="btn btn-brass" data-i18n="hero_cta_shop">Explore Coffee &amp; Prices</a>
+          <a href="#locations" class="btn btn-outline-light" data-i18n="hero_cta_visit">Visit Our 3 Tbilisi Locations</a>
+        </div>
+      </div>
+
+      <div class="hero-proof">
+        <div class="container hero-proof-grid">
+          <div class="proof-item">
+            <span class="proof-value">1998</span>
+            <span class="proof-label" data-i18n="proof_1">Italian espresso origins</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">2015</span>
+            <span class="proof-label" data-i18n="proof_2">Tbilisi roasting factory</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">SCA · ICO</span>
+            <span class="proof-label" data-i18n="proof_3">International memberships</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">ISO 22000</span>
+            <span class="proof-label" data-i18n="proof_4">HACCP · Kosher · FDA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: HERITAGE & ROASTERY CRAFT -->
+    <section class="section section-dark story-section" id="story">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-copy reveal">
+            <p class="eyebrow" data-i18n="story_eyebrow">Our Story · BB Company LLC</p>
+            <h2 class="section-title" data-i18n="story_title">Italian craft, roasted in the heart of Tbilisi.</h2>
+            <p class="lead-text" data-i18n="story_p1">
+              Our story began in 1998 when founder Alexander Beridze discovered his love for authentic espresso while living in Italy — building Georgia’s first importer of premium Italian coffee and machinery.
+            </p>
+            <p class="body-text" data-i18n="story_p2">
+              In 2015, BB Company opened its own modern roasting factory in Tbilisi and launched Caffe Mondo. Today, Mondo is an international family-owned brand with branches in the Republic of Georgia and the United States.
+            </p>
+
+            <blockquote class="press-quote">
+              <p data-i18n="forbes_quote">
+                “At Mondo, Dutch and Italian technologists combine old traditions with new technologies. It is appropriate that the name comes from an Italian word meaning ‘the world.’”
+              </p>
+              <footer>
+                <a href="https://forbes.ge/news/2667/one-coffee-bean-at-a-time" target="_blank" rel="noopener noreferrer" data-i18n="forbes_source">Forbes Georgia — Read feature ↗</a>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="story-visual reveal">
+            <figure class="editorial-frame">
+              <img src="assets/mondo-bar-trio.jpg" alt="Caffe Mondo Classic, Gold, and Premium 100g coffee bags arranged on a dark timber coffee bar in Tbilisi" loading="lazy" width="1400" height="694">
+              <figcaption data-i18n="story_caption">Classic, Gold &amp; Premium — roasted and packed in Tbilisi.</figcaption>
+            </figure>
+
+            <div class="craft-duet">
+              <figure class="editorial-frame">
+                <img src="assets/roaster-lab.jpg" alt="Caffe Mondo master coffee technologist inspecting freshly sample-roasted beans beside a brass sample roaster" loading="lazy" width="1200" height="800">
+                <figcaption data-i18n="lab_caption">Sample roasting &amp; cupping control</figcaption>
+              </figure>
+              <figure class="editorial-frame">
+                <img src="assets/factory-floor.jpg" alt="Inside Caffe Mondo Tbilisi automated coffee roasting and three-layer packaging facility" loading="lazy" width="1600" height="1067">
+                <figcaption data-i18n="factory_caption">Tbilisi automated packaging line</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Concrete Roastery Specs -->
+        <div class="craft-pillars reveal">
+          <article class="pillar">
+            <span class="pillar-num">01</span>
+            <h3 data-i18n="pillar1_title">Roasting in Italian</h3>
+            <p data-i18n="pillar1_text">Two leading Italian and Dutch coffee laboratories partner on every Mondo recipe, tailoring roast curves to each bean origin.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-num">02</span>
+            <h3 data-i18n="pillar2_title">Automated Dual-Clean Process</h3>
+            <p data-i18n="pillar2_text">Green beans are cleaned before roasting, air-cooled, and cleaned a second time before blending and grinding on Italian &amp; Japanese machinery.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-num">03</span>
+            <h3 data-i18n="pillar3_title">Three-Layer Aroma Barrier</h3>
+            <p data-i18n="pillar3_text">Special three-layer Italian and Japanese packaging seals in freshly roasted oils and aroma under ISO 22000, HACCP, Kosher, and FDA standards.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ALABASTER STUDIO CATALOG -->
+    <section class="section section-light catalog-section" id="collection">
+      <div class="container">
+        <div class="catalog-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-dark" data-i18n="cat_eyebrow">Official Mondo Catalog · Prices in GEL (₾)</p>
+            <h2 class="section-title section-title-dark" data-i18n="cat_title">Roasted to order for home &amp; bar.</h2>
+          </div>
+          <p class="catalog-intro" data-i18n="cat_intro">
+            Pick a category below, add your favorites to the bag to see your instant total, then order by phone, email, or directly via our online store.
+          </p>
+        </div>
+
+        <!-- Clear Category Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Product categories" id="categoryTabs">
+          <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-cat="all" data-i18n="tab_all">All Products</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="beans" data-i18n="tab_beans">Whole Beans</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="ground" data-i18n="tab_ground">Ground Coffee</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="drip" data-i18n="tab_drip">Drip Coffee</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="capsules" data-i18n="tab_capsules">Capsules</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="machines" data-i18n="tab_machines">Machines</button>
+        </div>
+
+        <!-- Product Studio Cards (rendered by app.js for instant bilingual sync & bag integration) -->
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+        <!-- Compact Extended Ledger: Value Packs, 100g Finely Ground & Tea -->
+        <div class="ledger-wrap reveal">
+          <div class="ledger-head">
+            <h3 class="ledger-title" data-i18n="ledger_title">Also Available from Our Roastery &amp; Tea Room</h3>
+            <a href="https://mondo.ge/online-shop/" target="_blank" rel="noopener noreferrer" class="text-link-dark" data-i18n="ledger_shop_link">Browse full store on mondo.ge ↗</a>
+          </div>
+          <div class="ledger-columns" id="ledgerGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: HORECA, RETAIL & WHOLESALE -->
+    <section class="section section-dark horeca-section" id="horeca">
+      <div class="container">
+        <div class="horeca-grid">
+          <div class="horeca-media reveal">
+            <figure class="editorial-frame editorial-frame-tall">
+              <img src="assets/horeca-rancilio.jpg" alt="Barista preparing espresso on a commercial Rancilio Classe 11 machine supplied by Caffe Mondo" loading="lazy" width="1400" height="943">
+            </figure>
+            <div class="partners-strip">
+              <span class="partners-label" data-i18n="partners_label">Official Equipment &amp; Beverage Partners</span>
+              <p class="partners-list">Rancilio · Saeco · Mahlkönig · Illy · PUQpress · Bravilor · Motta · Macap</p>
+            </div>
+          </div>
+
+          <div class="horeca-copy reveal">
+            <p class="eyebrow" data-i18n="horeca_eyebrow">Business &amp; Partnerships</p>
+            <h2 class="section-title" data-i18n="horeca_title">Built for cafés, hotels, and nationwide retail.</h2>
+            <p class="body-text" data-i18n="horeca_intro">
+              Whether you run a boutique espresso bar in Vake, a five-star hotel, or a regional retail chain, our Tbilisi team delivers beans, commercial machinery, and ongoing technical support.
+            </p>
+
+            <div class="division-list">
+              <article class="division-card">
+                <h3 data-i18n="div1_title">HO.RE.CA.</h3>
+                <p data-i18n="div1_text">Premium espresso blends, commercial Italian espresso machines and Mahlkönig grinders, branded porcelain tableware, maintenance service, and continuous barista training.</p>
+              </article>
+              <article class="division-card">
+                <h3 data-i18n="div2_title">Retail &amp; Home</h3>
+                <p data-i18n="div2_text">Distinctive 100% Arabica bags, single-serve drip boxes, Nespresso®-compatible aluminum capsules, and compact capsule machines designed for effortless daily brewing.</p>
+              </article>
+              <article class="division-card">
+                <h3 data-i18n="div3_title">Wholesale Networks</h3>
+                <p data-i18n="div3_text">Dependable large-scale supply across Georgia and export markets, available in consumer retail formats and dedicated 10 kg wholesale packaging.</p>
+              </article>
+            </div>
+
+            <div class="horeca-actions">
+              <button type="button" class="btn btn-brass" id="openInquiryBtn" data-i18n="horeca_cta">Request Business Consultation</button>
+              <a href="tel:+995322984024" class="btn btn-outline-light">(+995 32) 298 40 24</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: 3 TBILISI LOCATIONS & REAL EMBEDDED GOOGLE MAPS -->
+    <section class="section section-obsidian locations-section" id="locations">
+      <div class="container">
+        <div class="locations-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="loc_eyebrow">Visit Caffe Mondo in Tbilisi</p>
+            <h2 class="section-title" data-i18n="loc_title">Three places to taste, shop, or meet our team.</h2>
+          </div>
+          <p class="body-text locations-hint" data-i18n="loc_hint">
+            Tap any location below to switch the live map, copy the exact address, or call that branch directly.
+          </p>
+        </div>
+
+        <div class="locations-grid reveal">
+          <div class="branch-list" role="tablist" aria-label="Tbilisi branches" id="branchList">
+            <!-- Rendered & bound by app.js -->
+          </div>
+
+          <div class="map-panel">
+            <div class="map-frame-wrap">
+              <iframe
+                id="branchMap"
+                title="Caffe Mondo Tbilisi location on Google Maps"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2974.5003429458216!2d44.76503855102021!3d41.79598077842616!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40446e77040554e3%3A0x667d0b39815f7b57!2sMondo!5e0!3m2!1sen!2sus!4v1587206387078!5m2!1sen!2sus"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+
+            <div class="map-bar" id="activeBranchBar">
+              <div class="map-bar-info">
+                <strong id="activeBranchTitle">Main Office, Coffee Factory &amp; Shop</strong>
+                <span id="activeBranchAddr">29 Catholicos Abraham I Street, 0131 Tbilisi, Georgia</span>
+              </div>
+              <div class="map-bar-actions">
+                <button type="button" class="btn btn-sm btn-outline-light" id="copyAddrBtn" data-i18n="btn_copy_addr">Copy Address</button>
+                <a href="https://www.google.com/maps/search/?api=1&query=29+Catholicos+Abraham+I+Street+Tbilisi+Georgia" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-brass" id="openMapsLink" data-i18n="btn_directions">Open in Google Maps ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/mondo-logo.png" alt="Caffe Mondo logo" class="footer-logo" width="80" height="101">
+        <p class="footer-tagline" data-i18n="footer_tagline">Perfection created with coffee beans. Roasted in Tbilisi, Georgia — branches in Georgia &amp; USA.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer_explore">Explore</h3>
+        <ul>
+          <li><a href="#story" data-i18n="nav_story">Heritage</a></li>
+          <li><a href="#collection" data-i18n="nav_collection">Coffee &amp; Shop</a></li>
+          <li><a href="#horeca" data-i18n="nav_horeca">HORECA</a></li>
+          <li><a href="#locations" data-i18n="nav_locations">Locations</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer_contact">Contact</h3>
+        <ul>
+          <li><a href="tel:+995322984024">(+995 32) 298 40 24</a></li>
+          <li><a href="mailto:info@bb-company.com">info@bb-company.com</a></li>
+          <li><span data-i18n="footer_hq">29 Catholicos Abraham I St, Tbilisi</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer_follow">Channels</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/mondogeorgia/" target="_blank" rel="noopener noreferrer">Instagram (@mondogeorgia)</a></li>
+          <li><a href="https://www.facebook.com/mondogeorgia/" target="_blank" rel="noopener noreferrer">Facebook (@mondogeorgia)</a></li>
+          <li><a href="https://mondo.ge/online-shop/" target="_blank" rel="noopener noreferrer" data-i18n="footer_store">Official Online Store</a></li>
+          <li><a href="https://forbes.ge/news/2667/one-coffee-bean-at-a-time" target="_blank" rel="noopener noreferrer">Forbes Georgia</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2025 BB Company LLC · Caffe Mondo</p>
+      <p data-i18n="footer_certs">ISO 22000 · HACCP · Kosher · FDA · SCA &amp; ICO Member</p>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY THUMB-ZONE BAR (<= 768px) -->
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a href="tel:+995322984024" class="mobile-bar-btn" data-i18n="mob_call">Call</a>
+    <a href="#locations" class="mobile-bar-btn" data-i18n="mob_locations">Locations</a>
+    <button type="button" class="mobile-bar-btn mobile-bar-accent" id="mobileBagBtn">
+      <span data-i18n="nav_bag">Bag</span> (<span id="mobileBagCount">0</span>)
+    </button>
+  </div>
+
+  <!-- ORDER BAG DRAWER (<dialog>) -->
+  <dialog class="drawer-dialog" id="bagDialog" aria-labelledby="bagDialogTitle">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h2 id="bagDialogTitle" data-i18n="bag_title">Your Coffee Bag</h2>
+        <button type="button" class="icon-close" data-close-dialog="bagDialog" aria-label="Close bag">×</button>
+      </div>
+
+      <div class="drawer-body" id="bagItems"></div>
+
+      <div class="drawer-foot">
+        <div class="bag-total-row">
+          <span data-i18n="bag_total">Estimated Total</span>
+          <strong id="bagTotal">0.00 ₾</strong>
+        </div>
+        <p class="bag-note" data-i18n="bag_note">Order directly with our Tbilisi team by phone or email, or copy your list in one tap.</p>
+        <div class="bag-foot-actions">
+          <button type="button" class="btn btn-brass btn-full" id="copyOrderBtn" data-i18n="bag_copy">Copy Order List</button>
+          <div class="bag-foot-row">
+            <a href="tel:+995322984024" class="btn btn-outline-light btn-sm" data-i18n="bag_call">Call Tbilisi</a>
+            <a href="mailto:info@bb-company.com" id="emailOrderLink" class="btn btn-outline-light btn-sm" data-i18n="bag_email">Email Order</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- HORECA / WHOLESALE CONSULTATION MODAL (<dialog>) -->
+  <dialog class="modal-dialog" id="inquiryDialog" aria-labelledby="inquiryTitle">
+    <div class="modal-card">
+      <div class="drawer-head">
+        <h2 id="inquiryTitle" data-i18n="inq_title">HORECA &amp; Wholesale Inquiry</h2>
+        <button type="button" class="icon-close" data-close-dialog="inquiryDialog" aria-label="Close form">×</button>
+      </div>
+
+      <form id="inquiryForm" class="inquiry-form" novalidate>
+        <p class="modal-sub" data-i18n="inq_sub">Tell us about your café, hotel, office, or retail store. Our Tbilisi team replies directly from info@bb-company.com.</p>
+
+        <label class="field">
+          <span data-i18n="inq_name_label">Your Name</span>
+          <input type="text" name="name" required autocomplete="name" placeholder="Giorgi Beridze">
+        </label>
+
+        <label class="field">
+          <span data-i18n="inq_type_label">Partnership Type</span>
+          <select name="division">
+            <option value="HORECA" data-i18n="inq_opt_horeca">HO.RE.CA. (Café / Restaurant / Hotel)</option>
+            <option value="Wholesale" data-i18n="inq_opt_wholesale">Wholesale (10 kg &amp; Retail Networks)</option>
+            <option value="Office" data-i18n="inq_opt_office">Office Coffee &amp; Machines</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span data-i18n="inq_contact_label">Phone or Email</span>
+          <input type="text" name="contact" required placeholder="+995 5XX XX XX XX">
+        </label>
+
+        <label class="field">
+          <span data-i18n="inq_msg_label">What are you looking for?</span>
+          <textarea name="message" rows="3" placeholder="Espresso beans, Rancilio machine, Mahlkönig grinder..."></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-brass btn-full" data-i18n="inq_submit">Prepare Inquiry</button>
+      </form>
+
+      <div class="inquiry-success" id="inquirySuccess" hidden>
+        <p class="success-badge" data-i18n="inq_ready">Inquiry Ready</p>
+        <p class="modal-sub" id="inquirySummaryText"></p>
+        <div class="bag-foot-actions">
+          <a href="mailto:info@bb-company.com" id="inquiryMailto" class="btn btn-brass btn-full" data-i18n="inq_send_email">Send via Email (info@bb-company.com)</a>
+          <a href="tel:+995322984024" class="btn btn-outline-light btn-full" data-i18n="bag_call">Call (+995 32) 298 40 24</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- SUBTLE TOAST FEEDBACK -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
